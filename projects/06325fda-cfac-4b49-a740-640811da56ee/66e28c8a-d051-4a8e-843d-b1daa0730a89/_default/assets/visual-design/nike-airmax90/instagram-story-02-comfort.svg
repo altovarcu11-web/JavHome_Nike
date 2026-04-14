@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="Visible Air">
+  <title>Visible Air</title>
+  <desc>Story comfort angle</desc>
+  
+      
+    <rect width="1080" height="1920" fill="#111111" />
+    <path d="M 54 1536 C 302.40000000000003 1036.8000000000002, 561.6 1824, 1026 652.8000000000001" fill="none" stroke="#ffffff" stroke-width="12.96" opacity="0.18" />
+    <rect x="-80" y="-70" width="194.4" height="67.2" transform="rotate(-12 -80 -70)" fill="#ff3b30" opacity="0.95" /><rect x="161" y="103" width="194.4" height="67.2" transform="rotate(-12 161 103)" fill="#00a7a5" opacity="0.7" /><rect x="402" y="276" width="194.4" height="67.2" transform="rotate(-12 402 276)" fill="#c8ff2e" opacity="0.95" /><rect x="643" y="449" width="194.4" height="67.2" transform="rotate(-12 643 449)" fill="#ff3b30" opacity="0.7" /><rect x="884" y="622" width="194.4" height="67.2" transform="rotate(-12 884 622)" fill="#00a7a5" opacity="0.95" /><rect x="45" y="795" width="194.4" height="67.2" transform="rotate(-12 45 795)" fill="#c8ff2e" opacity="0.7" /><rect x="286" y="968" width="194.4" height="67.2" transform="rotate(-12 286 968)" fill="#ff3b30" opacity="0.95" /><rect x="527" y="1141" width="194.4" height="67.2" transform="rotate(-12 527 1141)" fill="#00a7a5" opacity="0.7" /><rect x="768" y="1314" width="194.4" height="67.2" transform="rotate(-12 768 1314)" fill="#c8ff2e" opacity="0.95" />
+    <rect x="64.8" y="153.6" width="388.8" height="1497.6000000000001" fill="#111111" opacity="0.72" />
+  
+      
+  <g transform="translate(540 1113.6) scale(-1.0285714285714285 1.0285714285714285) translate(-540 -1113.6)">
+    <path d="M 200.5714285714286 1206.1714285714284 C 308.57142857142856 1144.4571428571428, 370.28571428571433 1033.3714285714284, 483.42857142857144 1039.542857142857 C 622.2857142857142 1046.742857142857, 706.6285714285714 1115.6571428571428, 850.6285714285714 1150.6285714285714 C 941.1428571428571 1173.2571428571428, 972 1208.2285714285713, 941.1428571428571 1249.3714285714284 L 212.91428571428577 1249.3714285714284 C 169.71428571428578 1247.3142857142857, 161.48571428571432 1228.8, 200.5714285714286 1206.1714285714284 Z" fill="#ffffff" stroke="#111111" stroke-width="10.285714285714285" />
+    <path d="M 329.14285714285717 1175.3142857142857 C 401.14285714285717 1084.8, 507.0857142857143 1072.4571428571428, 637.7142857142857 1159.8857142857141" fill="none" stroke="#ff3b30" stroke-width="22.628571428571426" stroke-linecap="round" />
+    <rect x="665.4857142857143" y="1193.8285714285714" width="150.17142857142855" height="39.08571428571428" rx="19.54285714285714" fill="#f6f2ea" stroke="#111111" stroke-width="6.171428571428571" />
+    <circle cx="712.8" cy="1212.3428571428572" r="17.485714285714284" fill="#00a7a5" />
+    <path d="M 272.5714285714286 1253.4857142857143 L 918.5142857142857 1253.4857142857143" stroke="#111111" stroke-width="24.685714285714283" stroke-linecap="round" />
+    <path d="M 442.2857142857143 1090.9714285714285 L 558.5142857142857 1146.5142857142855" stroke="#111111" stroke-width="8.228571428571428" stroke-linecap="round" />
+    <path d="M 490.62857142857143 1082.742857142857 L 603.7714285714286 1136.2285714285713" stroke="#111111" stroke-width="8.228571428571428" stroke-linecap="round" />
+    <path d="M 387.7714285714286 1156.8 L 502.9714285714286 1208.2285714285713" stroke="#6f7377" stroke-width="8.228571428571428" stroke-linecap="round" />
+  </g>
+      
+    <text x="97.2" y="307.2" font-family="Arial Black, Impact, sans-serif" font-size="89" font-weight="900" letter-spacing="0" fill="#ffffff">Visible Air</text>
+    <text x="97.2" y="376.79999999999995" font-family="Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="0" fill="#f6f2ea">Built for long days</text>
+  
+      <rect x="86.4" y="1574.3999999999999" width="518.4" height="134.4" rx="8" fill="#ffffff" opacity="0.94" />
+      <text x="108" y="1660.8" font-family="Arial, sans-serif" font-size="32" font-weight="800" letter-spacing="0" fill="#111111">CTA / COPY SLOT</text>
+      <text x="86.4" y="1824" font-family="Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="0" fill="#ffffff" opacity="0.74">Story comfort angle</text>
+    
+</svg>

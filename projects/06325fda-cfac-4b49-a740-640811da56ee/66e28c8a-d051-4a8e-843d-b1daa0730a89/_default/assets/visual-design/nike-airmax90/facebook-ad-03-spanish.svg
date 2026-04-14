@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="628" viewBox="0 0 1200 628" role="img" aria-label="Air Max 90">
+  <title>Air Max 90</title>
+  <desc>Facebook Spanish ad</desc>
+  
+      
+    <rect width="1200" height="628" fill="#111111" />
+    <path d="M 60 502.40000000000003 C 336.00000000000006 339.12, 624 596.6, 1140 213.52" fill="none" stroke="#ffffff" stroke-width="14.4" opacity="0.18" />
+    <rect x="-80" y="-70" width="216" height="28" transform="rotate(-12 -80 -70)" fill="#ff3b30" opacity="0.95" /><rect x="161" y="103" width="216" height="28" transform="rotate(-12 161 103)" fill="#00a7a5" opacity="0.7" /><rect x="402" y="276" width="216" height="28" transform="rotate(-12 402 276)" fill="#c8ff2e" opacity="0.95" /><rect x="643" y="449" width="216" height="28" transform="rotate(-12 643 449)" fill="#ff3b30" opacity="0.7" /><rect x="884" y="-6" width="216" height="28" transform="rotate(-12 884 -6)" fill="#00a7a5" opacity="0.95" /><rect x="-75" y="167" width="216" height="28" transform="rotate(-12 -75 167)" fill="#c8ff2e" opacity="0.7" /><rect x="166" y="340" width="216" height="28" transform="rotate(-12 166 340)" fill="#ff3b30" opacity="0.95" /><rect x="407" y="513" width="216" height="28" transform="rotate(-12 407 513)" fill="#00a7a5" opacity="0.7" /><rect x="648" y="58" width="216" height="28" transform="rotate(-12 648 58)" fill="#c8ff2e" opacity="0.95" />
+    <rect x="72" y="50.24" width="432" height="489.84000000000003" fill="#111111" opacity="0.72" />
+  
+      
+  <g transform="">
+    <path d="M 630.6285714285713 405.50857142857143 C 693.4285714285713 369.62285714285713, 729.3142857142856 305.0285714285714, 795.1047619047617 308.6171428571429 C 875.847619047619 312.80380952380955, 924.8914285714285 352.87619047619046, 1008.6247619047618 373.2114285714286 C 1061.2571428571428 386.3695238095238, 1079.1999999999998 406.70476190476194, 1061.2571428571428 430.62857142857143 L 637.8057142857142 430.62857142857143 C 612.6857142857142 429.432380952381, 607.9009523809523 418.6666666666667, 630.6285714285713 405.50857142857143 Z" fill="#ffffff" stroke="#111111" stroke-width="5.980952380952381" />
+    <path d="M 705.3904761904761 387.5657142857143 C 747.2571428571428 334.93333333333334, 808.8609523809523 327.75619047619045, 884.8190476190475 378.5942857142857" fill="none" stroke="#ff3b30" stroke-width="13.158095238095239" stroke-linecap="round" />
+    <rect x="900.9676190476189" y="398.3314285714286" width="87.32190476190476" height="22.727619047619047" rx="11.363809523809524" fill="#f6f2ea" stroke="#111111" stroke-width="3.588571428571429" />
+    <circle cx="928.4799999999999" cy="409.0971428571429" r="10.167619047619048" fill="#00a7a5" />
+    <path d="M 672.4952380952379 433.0209523809524 L 1048.0990476190475 433.0209523809524" stroke="#111111" stroke-width="14.354285714285716" stroke-linecap="round" />
+    <path d="M 771.1809523809522 338.52190476190475 L 838.7657142857141 370.81904761904764" stroke="#111111" stroke-width="4.784761904761905" stroke-linecap="round" />
+    <path d="M 799.2914285714285 333.7371428571429 L 865.0819047619046 364.83809523809526" stroke="#111111" stroke-width="4.784761904761905" stroke-linecap="round" />
+    <path d="M 739.4819047619046 376.8 L 806.4685714285713 406.70476190476194" stroke="#6f7377" stroke-width="4.784761904761905" stroke-linecap="round" />
+  </g>
+      
+    <text x="96" y="113.03999999999999" font-family="Arial Black, Impact, sans-serif" font-size="52" font-weight="900" letter-spacing="0" fill="#ffffff">Air Max 90</text>
+    <text x="96" y="153.51111111111112" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0" fill="#f6f2ea">Comodidad visible para tu ciudad</text>
+  
+      <rect x="96" y="514.9599999999999" width="336.00000000000006" height="52" rx="8" fill="#ffffff" opacity="0.94" />
+      <text x="120" y="543.22" font-family="Arial, sans-serif" font-size="24" font-weight="800" letter-spacing="0" fill="#111111">CTA / COPY SLOT</text>
+      <text x="96" y="596.6" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="0" fill="#ffffff" opacity="0.74">Facebook Spanish ad</text>
+    
+</svg>

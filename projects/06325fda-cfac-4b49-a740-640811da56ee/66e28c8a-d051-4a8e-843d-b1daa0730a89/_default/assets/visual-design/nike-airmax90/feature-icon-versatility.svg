@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="FIT">
+  <title>FIT</title>
+  <desc>Feature icon: outfit versatility</desc>
+  
+    <rect width="512" height="512" fill="#f6f2ea" />
+    <circle cx="256" cy="256" r="178" fill="#ff3b30" opacity="0.92" />
+    <path d="M126 286 C178 204, 278 186, 386 252" fill="none" stroke="#111111" stroke-width="26" stroke-linecap="round" />
+    <text x="256" y="286" text-anchor="middle" font-family="Arial Black, Impact, sans-serif" font-size="118" font-weight="900" letter-spacing="0" fill="#ffffff">FIT</text>
+  
+</svg>

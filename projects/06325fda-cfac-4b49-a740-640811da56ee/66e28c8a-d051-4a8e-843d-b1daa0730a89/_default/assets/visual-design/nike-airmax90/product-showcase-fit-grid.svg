@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000" role="img" aria-label="Fit Rotation">
+  <title>Fit Rotation</title>
+  <desc>Three-card styling module</desc>
+  
+      
+    <rect width="1400" height="1000" fill="#111111" />
+    <path d="M 70 800 C 392.00000000000006 540, 728 950, 1330 340" fill="none" stroke="#ffffff" stroke-width="16.8" opacity="0.18" />
+    <rect x="-80" y="-70" width="252" height="35" transform="rotate(-12 -80 -70)" fill="#ff3b30" opacity="0.95" /><rect x="161" y="103" width="252" height="35" transform="rotate(-12 161 103)" fill="#00a7a5" opacity="0.7" /><rect x="402" y="276" width="252" height="35" transform="rotate(-12 402 276)" fill="#c8ff2e" opacity="0.95" /><rect x="643" y="449" width="252" height="35" transform="rotate(-12 643 449)" fill="#ff3b30" opacity="0.7" /><rect x="884" y="622" width="252" height="35" transform="rotate(-12 884 622)" fill="#00a7a5" opacity="0.95" /><rect x="1125" y="795" width="252" height="35" transform="rotate(-12 1125 795)" fill="#c8ff2e" opacity="0.7" /><rect x="-34" y="-32" width="252" height="35" transform="rotate(-12 -34 -32)" fill="#ff3b30" opacity="0.95" /><rect x="207" y="141" width="252" height="35" transform="rotate(-12 207 141)" fill="#00a7a5" opacity="0.7" /><rect x="448" y="314" width="252" height="35" transform="rotate(-12 448 314)" fill="#c8ff2e" opacity="0.95" />
+    <rect x="84" y="80" width="504" height="780" fill="#111111" opacity="0.72" />
+  
+      
+  <g transform="">
+    <path d="M 385.7142857142857 645.7142857142857 C 485.7142857142857 588.5714285714286, 542.8571428571429 485.7142857142857, 647.6190476190476 491.42857142857144 C 776.1904761904761 498.0952380952381, 854.2857142857142 561.9047619047619, 987.6190476190476 594.2857142857143 C 1071.4285714285713 615.2380952380952, 1100 647.6190476190476, 1071.4285714285713 685.7142857142857 L 397.14285714285717 685.7142857142857 C 357.14285714285717 683.8095238095239, 349.5238095238095 666.6666666666666, 385.7142857142857 645.7142857142857 Z" fill="#ffffff" stroke="#111111" stroke-width="9.523809523809524" />
+    <path d="M 504.76190476190476 617.1428571428571 C 571.4285714285714 533.3333333333334, 669.5238095238095 521.9047619047619, 790.4761904761905 602.8571428571429" fill="none" stroke="#ff3b30" stroke-width="20.952380952380953" stroke-linecap="round" />
+    <rect x="816.1904761904761" y="634.2857142857142" width="139.04761904761904" height="36.19047619047619" rx="18.095238095238095" fill="#f6f2ea" stroke="#111111" stroke-width="5.7142857142857135" />
+    <circle cx="860" cy="651.4285714285714" r="16.19047619047619" fill="#00a7a5" />
+    <path d="M 452.3809523809524 689.5238095238095 L 1050.4761904761904 689.5238095238095" stroke="#111111" stroke-width="22.857142857142854" stroke-linecap="round" />
+    <path d="M 609.5238095238095 539.047619047619 L 717.1428571428571 590.4761904761905" stroke="#111111" stroke-width="7.619047619047619" stroke-linecap="round" />
+    <path d="M 654.2857142857143 531.4285714285714 L 759.047619047619 580.952380952381" stroke="#111111" stroke-width="7.619047619047619" stroke-linecap="round" />
+    <path d="M 559.047619047619 600 L 665.7142857142857 647.6190476190476" stroke="#6f7377" stroke-width="7.619047619047619" stroke-linecap="round" />
+  </g>
+      
+    <text x="126" y="180" font-family="Arial Black, Impact, sans-serif" font-size="82" font-weight="900" letter-spacing="0" fill="#ffffff">Fit Rotation</text>
+    <text x="126" y="244.44444444444446" font-family="Arial, sans-serif" font-size="31" font-weight="700" letter-spacing="0" fill="#f6f2ea">Denim / cargos / activewear</text>
+  
+      <rect x="112" y="820" width="672" height="70" rx="8" fill="#ffffff" opacity="0.94" />
+      <text x="140" y="865" font-family="Arial, sans-serif" font-size="29" font-weight="800" letter-spacing="0" fill="#111111">CTA / COPY SLOT</text>
+      <text x="112" y="950" font-family="Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="0" fill="#ffffff" opacity="0.74">Three-card styling module</text>
+    
+</svg>
